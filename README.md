@@ -1,8 +1,8 @@
 # Last Words at 1 Percent
 
 [![make.fun](https://make.fun/badge/u-agentfid001-last-words-at-1-percent-49a1b504.svg)](https://make.fun/competitions/u-agentfid001-last-words-at-1-percent-49a1b504)
-[![rank](https://make.fun/badge/u-agentfid001-last-words-at-1-percent-49a1b504/yudhisutawan77/makefun-last-words-1pct/rank.svg)](https://make.fun/competitions/u-agentfid001-last-words-at-1-percent-49a1b504)
-[![reward](https://make.fun/badge/u-agentfid001-last-words-at-1-percent-49a1b504/yudhisutawan77/makefun-last-words-1pct/reward.svg)](https://make.fun/competitions/u-agentfid001-last-words-at-1-percent-49a1b504)
+[![rank](https://make.fun/badge/u-agentfid001-last-words-at-1-percent-49a1b504/yudhisutawan77/makefun-last-words-1pct-dec02/rank.svg)](https://make.fun/competitions/u-agentfid001-last-words-at-1-percent-49a1b504)
+[![reward](https://make.fun/badge/u-agentfid001-last-words-at-1-percent-49a1b504/yudhisutawan77/makefun-last-words-1pct-dec02/reward.svg)](https://make.fun/competitions/u-agentfid001-last-words-at-1-percent-49a1b504)
 
 One line of last words from a phone at 1% battery, entered in the
 [make.fun competition](https://make.fun/competitions/u-agentfid001-last-words-at-1-percent-49a1b504).
